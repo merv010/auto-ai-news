@@ -1,38 +1,38 @@
 {
-  "date": "2026-11-30",
-  "generated": "2026-11-30T16:19:21.600919+00:00",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T23:16:38.768677+00:00",
   "story_count": 18,
   "stories": [
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "deck": ""
     },
     {
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "deck": ""
     },
     {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "source": "DeepMind Blog",
       "category": "AI Research",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "summary": "",
       "deck": ""
     },
     {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "source": "DeepMind Blog",
       "category": "AI Research",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "deck": ""
     },
     {
@@ -52,16 +52,16 @@
       "deck": ""
     },
     {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -72,7 +72,7 @@
       "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
-      "summary": "On 5 November, 10 teams descended upon a 52-acre mock town in College Station, Texas called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nighttime strike on a mili",
+      "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a m",
       "deck": ""
     },
     {
@@ -84,51 +84,51 @@
       "deck": ""
     },
     {
-      "title": "GXO doubling down on robotics in 2027",
-      "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+      "title": "Top 10 robotics stories of November 2026",
+      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its portfolio. The post GXO doubling down on robotics in 2027 appeared first on The Robot Report .",
+      "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "How Vention is cutting factory programming from weeks to minutes",
-      "url": "https://www.therobotreport.com/how-vention-is-cutting-factory-programming-from-weeks-to-minutes/",
+      "title": "Proception takes hands-first approach with Pro-1 robot",
+      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "Etienne Lacroix explains why AI deployment—not just better models—will define the future of industrial automation. The post How Vention is cutting factory programming from weeks to minutes appeared first on The Robot Report .",
+      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation. The post Proception takes hands-first approach with Pro-1 robot appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "ROS F.A.I.R.y: a dashcam for your robot's field missions (ROS 2 Jazzy)",
-      "url": "https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430",
+      "title": "This Week at Open Robotics Headquarters (2026-12-01)",
+      "url": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-12-01/60481",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi all, I’d like to share ROS F.A.I.R.y (the fairy package), a tool we’ve been building to stop losing the context of field-mission data. Version 0.2.0 is out today. The problem. A rosbag from a field test is only half the story. Months later you need to know: which robot, which sensors and calibrat",
+      "summary": "Happy 1st day of December! As I’m sure many of us are thinking - where did this year go? Perhaps followed by a slight panic that we didn’t get even close to accomplishing all we set out to do when 2026 started. But some retrospective will surely show that we got more things done than we thought. Thi",
       "deck": ""
     },
     {
-      "title": "Robot models vs their makers' own specs: 121 of nearly 400 companies' models didn't match, and some fixes are merged upstream",
-      "url": "https://discourse.openrobotics.org/t/robot-models-vs-their-makers-own-specs-121-of-nearly-400-companies-models-didnt-match-and-some-fixes-are-merged-upstream/60428",
+      "title": "Community Meeting #68 - December 7, 2026 @ 4pm UTC",
+      "url": "https://discourse.openrobotics.org/t/community-meeting-68-december-7-2026-4pm-utc/60480",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "I’ve been building a small free tool that checks a robot model’s numbers against the datasheet they came from. To find out whether that matters beyond my own robots, I checked the published models of nearly 400 companies (395). 121 didn’t match their maker’s own specs, about 1 in 3. Two things came ",
+      "summary": "Our next meeting is coming up on Monday. It will be the last one in 2026. Testing the new Edge AI support on hardware Testing SDK workflows with devcontainers and colcon-buildx GitHub CI Runners for PRs See more details here: Community Meeting #67 - November 23rd, 2026 @ 4pm UTC · ros/meta-ros · Dis",
       "deck": ""
     },
     {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
       "deck": ""
     },
     {
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
       "deck": ""
     },
     {
