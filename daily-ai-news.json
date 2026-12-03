@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-01",
-  "generated": "2026-12-01T23:16:38.768677+00:00",
+  "date": "2026-12-03",
+  "generated": "2026-12-03T04:25:03.791937+00:00",
   "story_count": 18,
   "stories": [
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "deck": ""
     },
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "deck": ""
     },
     {
@@ -52,16 +52,16 @@
       "deck": ""
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -84,35 +84,35 @@
       "deck": ""
     },
     {
-      "title": "Top 10 robotics stories of November 2026",
-      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+      "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+      "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots. The post SafeWorld collaborates with NVIDIA to further safety testing for robotics appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "Proception takes hands-first approach with Pro-1 robot",
-      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "title": "Enchanted Tools enters liquidation, seeks buyer",
+      "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation. The post Proception takes hands-first approach with Pro-1 robot appeared first on The Robot Report .",
+      "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "This Week at Open Robotics Headquarters (2026-12-01)",
-      "url": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-12-01/60481",
+      "title": "The Open Robotics Annual Survey 2026 has closed",
+      "url": "https://discourse.openrobotics.org/t/the-open-robotics-annual-survey-2026-has-closed/60496",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Happy 1st day of December! As I’m sure many of us are thinking - where did this year go? Perhaps followed by a slight panic that we didn’t get even close to accomplishing all we set out to do when 2026 started. But some retrospective will surely show that we got more things done than we thought. Thi",
+      "summary": "During ROSCon Global in Toronto, we started a new survey initiative to learn more about the Open Robotics community and what you need from the OSRF and the Open Robotics software. The survey has now closed. We received far more responses than we hoped for - more than 300 people fully completed the s",
       "deck": ""
     },
     {
-      "title": "Community Meeting #68 - December 7, 2026 @ 4pm UTC",
-      "url": "https://discourse.openrobotics.org/t/community-meeting-68-december-7-2026-4pm-utc/60480",
+      "title": "SPP Conformance Toolkit: Independent testing of spatial policy evaluation",
+      "url": "https://discourse.openrobotics.org/t/spp-conformance-toolkit-independent-testing-of-spatial-policy-evaluation/60518",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Our next meeting is coming up on Monday. It will be the last one in 2026. Testing the new Edge AI support on hardware Testing SDK workflows with devcontainers and colcon-buildx GitHub CI Runners for PRs See more details here: Community Meeting #67 - November 23rd, 2026 @ 4pm UTC · ros/meta-ros · Dis",
+      "summary": "PlaceAuth Foundation has developed an initial conformance toolkit for the Spatial Policy Protocol (SPP) 0.1. https://github.com/placeauth/spp-conformance-toolkit The toolkit provides 18 reproducible evaluation cases covering hierarchical policy inheritance, contextual evaluation, conditional decisio",
       "deck": ""
     },
     {
