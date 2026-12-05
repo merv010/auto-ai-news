@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-04",
-  "generated": "2026-12-04T05:38:09.662543+00:00",
+  "date": "2026-12-05",
+  "generated": "2026-12-05T13:53:27.680595+00:00",
   "story_count": 18,
   "stories": [
     {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "deck": ""
     },
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "deck": ""
     },
     {
@@ -52,6 +52,14 @@
       "deck": ""
     },
     {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog",
+      "category": "AI Research",
+      "summary": "",
+      "deck": ""
+    },
+    {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
       "source": "Hugging Face Blog",
@@ -60,11 +68,11 @@
       "deck": ""
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "category": "AI Research",
-      "summary": "",
+      "title": "Video Friday: The Robot You’ll Want to Hug",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "source": "IEEE Spectrum Robotics",
+      "category": "Robotics",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enj",
       "deck": ""
     },
     {
@@ -76,43 +84,35 @@
       "deck": ""
     },
     {
-      "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
-      "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-      "source": "IEEE Spectrum Robotics",
-      "category": "Robotics",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enj",
-      "deck": ""
-    },
-    {
-      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-      "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+      "title": "Put the right intelligence in the right place",
+      "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms. The post U.S. Air Force to test Agility&#8217;s Digit humanoid in aircraft inspections appeared first on The Robot Report .",
+      "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
-      "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+      "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications. The post e-con Systems launches the Darsi Ultra edge AI compute platform appeared first on The Robot Report .",
+      "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "Mini Pupper v4 on an obstacle course: ROS 2 navigation with a reinforcement-learned walk",
-      "url": "https://discourse.openrobotics.org/t/mini-pupper-v4-on-an-obstacle-course-ros-2-navigation-with-a-reinforcement-learned-walk/60564",
+      "title": "How realistic is it to switch into a robotics software developer job at 50+?",
+      "url": "https://discourse.openrobotics.org/t/how-realistic-is-it-to-switch-into-a-robotics-software-developer-job-at-50/60620",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, We at MangDang have been teaching our small quadruped, Mini Pupper v4, to walk for the last couple of months. Recently we put it to the test on a mini obstacle course, combining ROS and reinforcement learning, and wanted to share how it’s going. It’s very much an early idea and a work i",
+      "summary": "For the last 5 years I have been teaching Computer Science in public schools. My real interest, though, has always been robotics software, especially autonomous UAVs, and I am looking to move into that field full-time. Before teaching, I spent years writing C++ code for industrial test simulations, ",
       "deck": ""
     },
     {
-      "title": "RFC: Draft REP 159 rosdistro extensions",
-      "url": "https://discourse.openrobotics.org/t/rfc-draft-rep-159-rosdistro-extensions/60557",
+      "title": "RobotCAD AI agent for robot design (mechanics, electronics, simulation) released",
+      "url": "https://discourse.openrobotics.org/t/robotcad-ai-agent-for-robot-design-mechanics-electronics-simulation-released/60618",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi Everyone, I wanted to let you know that we’d like to request your feedback on the new draft REP 159 for supporting extending rosdistros. This will help us collaborate between projects within OSRA more easily as well as enabling organizations to leverage a lot of the core infrastructure of the ROS",
+      "summary": "This release introduces an MCP (Model Context Protocol) and a set of built-in agent instructions for designing an entire robot, including its mechanical structure and electronic components. The agent also generates a BOM_Master (Bill of Materials) and a Power_Budget (for autonomy calculations). Simp",
       "deck": ""
     },
     {
