@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-05",
-  "generated": "2026-12-05T13:53:27.680595+00:00",
+  "date": "2026-12-06",
+  "generated": "2026-12-06T14:01:08.907813+00:00",
   "story_count": 18,
   "stories": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI Blog",
+      "category": "AI Research",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "deck": ""
+    },
     {
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "deck": ""
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI Blog",
-      "category": "AI Research",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "deck": ""
     },
     {
@@ -84,6 +84,14 @@
       "deck": ""
     },
     {
+      "title": "How to choose the right perception for mobile robots",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
       "title": "Put the right intelligence in the right place",
       "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
       "source": "The Robot Report",
@@ -92,11 +100,11 @@
       "deck": ""
     },
     {
-      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-      "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-      "source": "The Robot Report",
+      "title": "Kinetifact: Compile URDF robots into GLB assets with embedded joint behavior",
+      "url": "https://discourse.openrobotics.org/t/kinetifact-compile-urdf-robots-into-glb-assets-with-embedded-joint-behavior/60639",
+      "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
+      "summary": "Hi everyone, I’ve been developing an open-source project called Kinetifact , which compiles URDF robot descriptions into self-contained GLB assets with executable mechanical behavior using the KHR_interactivity glTF extension. My interest was in whether robot descriptions could be converted into por",
       "deck": ""
     },
     {
@@ -105,14 +113,6 @@
       "source": "ROS Discourse",
       "category": "Robotics",
       "summary": "For the last 5 years I have been teaching Computer Science in public schools. My real interest, though, has always been robotics software, especially autonomous UAVs, and I am looking to move into that field full-time. Before teaching, I spent years writing C++ code for industrial test simulations, ",
-      "deck": ""
-    },
-    {
-      "title": "RobotCAD AI agent for robot design (mechanics, electronics, simulation) released",
-      "url": "https://discourse.openrobotics.org/t/robotcad-ai-agent-for-robot-design-mechanics-electronics-simulation-released/60618",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "This release introduces an MCP (Model Context Protocol) and a set of built-in agent instructions for designing an entire robot, including its mechanical structure and electronic components. The agent also generates a BOM_Master (Bill of Materials) and a Power_Budget (for autonomy calculations). Simp",
       "deck": ""
     },
     {
