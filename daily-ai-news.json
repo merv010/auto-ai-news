@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "generated": "2026-12-06T14:01:08.907813+00:00",
-  "story_count": 18,
+  "date": "2026-12-07",
+  "generated": "2026-12-07T16:27:18.666592+00:00",
+  "story_count": 16,
   "stories": [
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -17,22 +17,6 @@
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "deck": ""
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
-      "deck": ""
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "deck": ""
     },
     {
@@ -52,16 +36,16 @@
       "deck": ""
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -100,19 +84,27 @@
       "deck": ""
     },
     {
-      "title": "Kinetifact: Compile URDF robots into GLB assets with embedded joint behavior",
-      "url": "https://discourse.openrobotics.org/t/kinetifact-compile-urdf-robots-into-glb-assets-with-embedded-joint-behavior/60639",
+      "title": "ROS 2 logging subsystem redesign: requirements ready for feedback",
+      "url": "https://discourse.openrobotics.org/t/ros-2-logging-subsystem-redesign-requirements-ready-for-feedback/60666",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, I’ve been developing an open-source project called Kinetifact , which compiles URDF robot descriptions into self-contained GLB assets with executable mechanical behavior using the KHR_interactivity glTF extension. My interest was in whether robot descriptions could be converted into por",
+      "summary": "Hi everyone, @clalancette is leading a redesign of the ROS 2 logging subsystem: the code behind RCLCPP_* , RCUTILS_LOG_* and the rclpy loggers that writes to the console, the log file and /rosout . The requirements document is ready for review, and we’ll discuss it at the ROS PMC meeting tomorrow, T",
       "deck": ""
     },
     {
-      "title": "How realistic is it to switch into a robotics software developer job at 50+?",
-      "url": "https://discourse.openrobotics.org/t/how-realistic-is-it-to-switch-into-a-robotics-software-developer-job-at-50/60620",
+      "title": "Screwing into DYNAMIXEL via NVIDIA Isaac™ GR00T with RL",
+      "url": "https://discourse.openrobotics.org/t/screwing-into-dynamixel-via-nvidia-isaac-gr00t-with-rl/60657",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "For the last 5 years I have been teaching Computer Science in public schools. My real interest, though, has always been robotics software, especially autonomous UAVs, and I am looking to move into that field full-time. Before teaching, I spent years writing C++ code for industrial test simulations, ",
+      "summary": "AI WORKER #24: Screwing into DYNAMIXEL via NVIDIA Isaac™ GR00T with RL We just published a new technical story detailing how we trained the ROBOTIS AI Worker to perform bimanual screw fastening using NVIDIA Isaac GR00T N1.7 and RL Tokens. While pretrained Vision-Language-Action (VLA) models handle b",
+      "deck": ""
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review AI",
+      "category": "Industry",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
       "deck": ""
     },
     {
@@ -121,14 +113,6 @@
       "source": "MIT Tech Review AI",
       "category": "Industry",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
-      "deck": ""
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Tech Review AI",
-      "category": "Industry",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
       "deck": ""
     },
     {
