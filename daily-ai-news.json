@@ -1,8 +1,16 @@
 {
-  "date": "2026-12-07",
-  "generated": "2026-12-07T16:27:18.666592+00:00",
-  "story_count": 16,
+  "date": "2026-12-08",
+  "generated": "2026-12-08T16:01:51.589721+00:00",
+  "story_count": 18,
   "stories": [
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI Blog",
+      "category": "AI Research",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "deck": ""
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -12,11 +20,19 @@
       "deck": ""
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI Blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "DeepMind Blog",
       "category": "AI Research",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "summary": "",
+      "deck": ""
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "deck": ""
     },
     {
@@ -36,6 +52,14 @@
       "deck": ""
     },
     {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "category": "AI Research",
+      "summary": "",
+      "deck": ""
+    },
+    {
       "title": "Harness Adapters for All, Now!",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
       "source": "Hugging Face Blog",
@@ -44,59 +68,59 @@
       "deck": ""
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "category": "AI Research",
-      "summary": "",
-      "deck": ""
-    },
-    {
-      "title": "Video Friday: The Robot You’ll Want to Hug",
-      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+      "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enj",
+      "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data center op",
       "deck": ""
     },
     {
-      "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
-      "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+      "title": "The Ups and Downs of Robot Sounds",
+      "url": "https://spectrum.ieee.org/robot-sounds",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
-      "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a m",
+      "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
       "deck": ""
     },
     {
-      "title": "How to choose the right perception for mobile robots",
-      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+      "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "Put the right intelligence in the right place",
-      "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+      "title": "Inside Motional’s road to driverless robotaxis with Uber",
+      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
+      "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "ROS 2 logging subsystem redesign: requirements ready for feedback",
-      "url": "https://discourse.openrobotics.org/t/ros-2-logging-subsystem-redesign-requirements-ready-for-feedback/60666",
+      "title": "ros2gen: Automatic CMakeLists.txt, package.xml and setup.py for ROS 2",
+      "url": "https://discourse.openrobotics.org/t/ros2gen-automatic-cmakelists-txt-package-xml-and-setup-py-for-ros-2/60707",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, @clalancette is leading a redesign of the ROS 2 logging subsystem: the code behind RCLCPP_* , RCUTILS_LOG_* and the rclpy loggers that writes to the console, the log file and /rosout . The requirements document is ready for review, and we’ll discuss it at the ROS PMC meeting tomorrow, T",
+      "summary": "Hi all, Tired of editing CMakeLists.txt, package.xml and setup.py every time you add a node or a service? I built ros2gen to do it automatically. You just write your code. ros2gen handles the build files. Fully automatic: Add a .cpp or .py node, and it is registered in CMakeLists.txt / setup.py Add ",
       "deck": ""
     },
     {
-      "title": "Screwing into DYNAMIXEL via NVIDIA Isaac™ GR00T with RL",
-      "url": "https://discourse.openrobotics.org/t/screwing-into-dynamixel-via-nvidia-isaac-gr00t-with-rl/60657",
+      "title": "NavRl Vs OpenRMF for fleets",
+      "url": "https://discourse.openrobotics.org/t/navrl-vs-openrmf-for-fleets/60704",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "AI WORKER #24: Screwing into DYNAMIXEL via NVIDIA Isaac™ GR00T with RL We just published a new technical story detailing how we trained the ROBOTIS AI Worker to perform bimanual screw fastening using NVIDIA Isaac GR00T N1.7 and RL Tokens. While pretrained Vision-Language-Action (VLA) models handle b",
+      "summary": "I built navRl, a learned layer that sits between each robot’s Nav2 and its base. It decides, for its own robot only, whether to go, yield, back off, or make way. Stock Nav2 stays unchanged, and there’s no central server. What’s different: most multi-robot coordination methods, from Open-RMF to recen",
+      "deck": ""
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review AI",
+      "category": "Industry",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
       "deck": ""
     },
     {
@@ -105,14 +129,6 @@
       "source": "MIT Tech Review AI",
       "category": "Industry",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
-      "deck": ""
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Tech Review AI",
-      "category": "Industry",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
       "deck": ""
     },
     {
