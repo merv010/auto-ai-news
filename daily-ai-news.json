@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-09",
-  "generated": "2026-12-09T18:32:41.400693+00:00",
+  "date": "2026-12-10",
+  "generated": "2026-12-10T20:22:46.589711+00:00",
   "story_count": 18,
   "stories": [
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "deck": ""
     },
     {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "deck": ""
     },
     {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "source": "DeepMind Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "source": "DeepMind Blog",
       "category": "AI Research",
-      "summary": "",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "deck": ""
     },
     {
@@ -52,27 +52,27 @@
       "deck": ""
     },
     {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+      "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
       "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
-      "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data center op",
+      "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center op",
       "deck": ""
     },
     {
@@ -84,35 +84,35 @@
       "deck": ""
     },
     {
-      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-      "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\" The post A surgeon’s take on J&#038;J’s Monarch robot for kidney stones appeared first on The Robot Report .",
+      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+      "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots. The post Why biomechanical accuracy matters more than photorealism in humanoid training appeared first on The Robot Report .",
+      "summary": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "Running the Universal Robots ROS 2 driver on the camera: OAK 4 Lite ToF on a UR7e wrist",
-      "url": "https://discourse.openrobotics.org/t/running-the-universal-robots-ros-2-driver-on-the-camera-oak-4-lite-tof-on-a-ur7e-wrist/60761",
+      "title": "OpenCV 5 GUI with industrial integrations",
+      "url": "https://discourse.openrobotics.org/t/opencv-5-gui-with-industrial-integrations/60801",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "I’m Max McLaughlin, Director of Product &amp; Growth at Luxonis. Luxonis is an OSRA Silver member, and this is about our product, so I’m saying that up front. My colleague Carson posted a launch note and a depthai-ros question a few days ago ( OAK 4 Lite: on-device neural stereo and optional ToF fus",
+      "summary": "I made an open source GUI for OpenCV 5. It has extra tools like SimpleITK, Skimage, zbar, and some others. There’s support for depth maps, 3D point clouds, and some industrial/ROS integrations. I also have some custom tools I’ve been working on like SimplePatternMatching with parallax aware flex mat",
       "deck": ""
     },
     {
-      "title": "征集｜请做过机械臂视觉调试的朋友帮写两条标定工单",
-      "url": "https://discourse.openrobotics.org/t/topic/60752",
+      "title": "Arm Planning Is Not Magic – A free, interactive, open-source course on robot arm motion planning",
+      "url": "https://discourse.openrobotics.org/t/arm-planning-is-not-magic-a-free-interactive-open-source-course-on-robot-arm-motion-planning/60783",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "大家好，我是机械工程硕士生，正在研究固定相机工作站的自动手眼标定。想邀请做过机器人调试、机器视觉或手眼标定的朋友，用自己平时的说法写两条简短任务说明。 场景是相机固定在工作台旁，标定板装在机械臂末端。如果标定中途漏拍、验收参考暂时不可用，你会怎么把任务交代给同事？每条几句话即可，无需操作设备，也只需使用虚构或脱敏的场景。 如果愿意参与，可以评论或私信我。我会私下收集任务原文，并请你另写一句实际希望怎么处理。经你同意后，材料将匿名用于硕士课题的仿真对照。 1 post - 1 participant Read full topic",
+      "summary": "Hey everyone, I’ve been working on an open-source project called arm-planning-is-not-magic and wanted to share it with the robotics community. Something I’ve noticed over the years while working in robotics is that there are plenty of resources explaining how to use motion planning frameworks like M",
       "deck": ""
     },
     {
