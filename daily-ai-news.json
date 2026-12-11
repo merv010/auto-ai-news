@@ -1,38 +1,22 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10T20:22:46.589711+00:00",
-  "story_count": 18,
+  "date": "2026-12-11",
+  "generated": "2026-12-11T21:31:20.008333+00:00",
+  "story_count": 16,
   "stories": [
     {
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "deck": ""
     },
     {
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "deck": ""
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
-      "deck": ""
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "deck": ""
     },
     {
@@ -52,16 +36,16 @@
       "deck": ""
     },
     {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -84,35 +68,43 @@
       "deck": ""
     },
     {
-      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
+      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
+      "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-      "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
       "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
+      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "OpenCV 5 GUI with industrial integrations",
-      "url": "https://discourse.openrobotics.org/t/opencv-5-gui-with-industrial-integrations/60801",
+      "title": "ROS News for the Week of December 7th, 2026",
+      "url": "https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-7th-2026/60850",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "I made an open source GUI for OpenCV 5. It has extra tools like SimpleITK, Skimage, zbar, and some others. There’s support for depth maps, 3D point clouds, and some industrial/ROS integrations. I also have some custom tools I’ve been working on like SimplePatternMatching with parallax aware flex mat",
+      "summary": "ROS News for the Week of December 7th, 2026 Our colleagues over at MangDang have joined the OSRA ! This coming Tuesday they are launching a Kickstarter for the Mini Pupper 4 , a desktop quadruped robot that runs ROS 2 Jazzy out of the gate and supports a full RL training pipeline. The latest iterati",
       "deck": ""
     },
     {
-      "title": "Arm Planning Is Not Magic – A free, interactive, open-source course on robot arm motion planning",
-      "url": "https://discourse.openrobotics.org/t/arm-planning-is-not-magic-a-free-interactive-open-source-course-on-robot-arm-motion-planning/60783",
+      "title": "Tf2_shm - one TF buffer per machine",
+      "url": "https://discourse.openrobotics.org/t/tf2-shm-one-tf-buffer-per-machine/60848",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hey everyone, I’ve been working on an open-source project called arm-planning-is-not-magic and wanted to share it with the robotics community. Something I’ve noticed over the years while working in robotics is that there are plenty of resources explaining how to use motion planning frameworks like M",
+      "summary": "Hi everyone! On the robots I work with, a lot of C++ and Python nodes need TF. When every node subscribes to the same transforms and keeps its own history, that work starts to add up, especially when CPU is already tight. I built tf2_shm so those nodes can share one TF buffer on the same Linux machi",
+      "deck": ""
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Tech Review AI",
+      "category": "Industry",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
       "deck": ""
     },
     {
@@ -121,14 +113,6 @@
       "source": "MIT Tech Review AI",
       "category": "Industry",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
-      "deck": ""
-    },
-    {
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Tech Review AI",
-      "category": "Industry",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
       "deck": ""
     },
     {
