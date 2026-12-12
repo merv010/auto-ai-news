@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated": "2026-12-11T21:31:20.008333+00:00",
+  "date": "2026-12-12",
+  "generated": "2026-12-12T20:14:22.205127+00:00",
   "story_count": 16,
   "stories": [
     {
@@ -68,6 +68,14 @@
       "deck": ""
     },
     {
+      "title": "The hidden data problem holding back physical AI",
+      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
       "title": "Why cataract surgery is an eye-opening challenge for robots",
       "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
       "source": "The Robot Report",
@@ -76,11 +84,11 @@
       "deck": ""
     },
     {
-      "title": "How Hai Robotics doubled its contracted robots in three months",
-      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-      "source": "The Robot Report",
+      "title": "Aerial Robotics Meeting - December 17th 2026",
+      "url": "https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853",
+      "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
+      "summary": "Hey fellow aerial roboticists! We’re back with another edition of the ROS Aerial Robotics community working group meeting! As we wrap up the year, we are excited to invite you to our last Aerial Robotics Working Group meeting of 2026 , a special 2026 Year-in-Review &amp; Community Open Floor session",
       "deck": ""
     },
     {
@@ -89,14 +97,6 @@
       "source": "ROS Discourse",
       "category": "Robotics",
       "summary": "ROS News for the Week of December 7th, 2026 Our colleagues over at MangDang have joined the OSRA ! This coming Tuesday they are launching a Kickstarter for the Mini Pupper 4 , a desktop quadruped robot that runs ROS 2 Jazzy out of the gate and supports a full RL training pipeline. The latest iterati",
-      "deck": ""
-    },
-    {
-      "title": "Tf2_shm - one TF buffer per machine",
-      "url": "https://discourse.openrobotics.org/t/tf2-shm-one-tf-buffer-per-machine/60848",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "Hi everyone! On the robots I work with, a lot of C++ and Python nodes need TF. When every node subscribes to the same transforms and keeps its own history, that work starts to add up, especially when CPU is already tight. I built tf2_shm so those nodes can share one TF buffer on the same Linux machi",
       "deck": ""
     },
     {
