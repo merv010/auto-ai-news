@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated": "2026-12-12T20:14:22.205127+00:00",
+  "date": "2026-12-13",
+  "generated": "2026-12-13T19:35:19.625139+00:00",
   "story_count": 16,
   "stories": [
     {
@@ -84,19 +84,19 @@
       "deck": ""
     },
     {
-      "title": "Aerial Robotics Meeting - December 17th 2026",
-      "url": "https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853",
+      "title": "Proposal: Improving Frame ID Management in Gazebo and ROS 2",
+      "url": "https://discourse.openrobotics.org/t/proposal-improving-frame-id-management-in-gazebo-and-ros-2/60904",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hey fellow aerial roboticists! We’re back with another edition of the ROS Aerial Robotics community working group meeting! As we wrap up the year, we are excited to invite you to our last Aerial Robotics Working Group meeting of 2026 , a special 2026 Year-in-Review &amp; Community Open Floor session",
+      "summary": "Hi everyone, We are working on improving frame ID management in Gazebo and its integration with ROS 2. The proposed design introduces two complementary mechanisms: World-level frame ID policies in Gazebo. Regular-expression-based frame ID rewriting in ros_gz_bridge . The goal is to simplify frame ID",
       "deck": ""
     },
     {
-      "title": "ROS News for the Week of December 7th, 2026",
-      "url": "https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-7th-2026/60850",
+      "title": "Robot fleet simulator with VDA 5050 support",
+      "url": "https://discourse.openrobotics.org/t/robot-fleet-simulator-with-vda-5050-support/60896",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "ROS News for the Week of December 7th, 2026 Our colleagues over at MangDang have joined the OSRA ! This coming Tuesday they are launching a Kickstarter for the Mini Pupper 4 , a desktop quadruped robot that runs ROS 2 Jazzy out of the gate and supports a full RL training pipeline. The latest iterati",
+      "summary": "Hi everyone, I am working on a project to simulate robot fleets: botsim It supports VDA 5050 and LIF layouts, job dispatching, traffic control, batteries and charging. It runs headless, and you can replay a run in a viewer. Feedback is welcome. 1 post - 1 participant Read full topic",
       "deck": ""
     },
     {
