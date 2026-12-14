@@ -1,22 +1,38 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13T19:35:19.625139+00:00",
+  "date": "2026-12-14",
+  "generated": "2026-12-14T21:46:08.777760+00:00",
   "story_count": 16,
   "stories": [
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "deck": ""
     },
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "deck": ""
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "deck": ""
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
       "deck": ""
     },
     {
@@ -68,51 +84,35 @@
       "deck": ""
     },
     {
-      "title": "The hidden data problem holding back physical AI",
-      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-      "source": "The Robot Report",
-      "category": "Robotics",
-      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
-      "deck": ""
-    },
-    {
-      "title": "Why cataract surgery is an eye-opening challenge for robots",
-      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-      "source": "The Robot Report",
-      "category": "Robotics",
-      "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
-      "deck": ""
-    },
-    {
-      "title": "Proposal: Improving Frame ID Management in Gazebo and ROS 2",
-      "url": "https://discourse.openrobotics.org/t/proposal-improving-frame-id-management-in-gazebo-and-ros-2/60904",
+      "title": "[Internship] GNC Engineer: Rover-Drone for contact NDT inspection @ Outrevol, Mérignac, France",
+      "url": "https://discourse.openrobotics.org/t/internship-gnc-engineer-rover-drone-for-contact-ndt-inspection-outrevol-merignac-france/60959",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, We are working on improving frame ID management in Gazebo and its integration with ROS 2. The proposed design introduces two complementary mechanisms: World-level frame ID policies in Gazebo. Regular-expression-based frame ID rewriting in ros_gz_bridge . The goal is to simplify frame ID",
+      "summary": "Hi everyone, At Outrevol, we develop a robot designed to inspect hard-to-reach structures (wind turbines, dams, …) using contact-based NDT. Its architecture is quite unique: https://www.outrevol.com/ . We’re a young team of passionate engineers, and we’d love to welcome one more for 6-months and may",
       "deck": ""
     },
     {
-      "title": "Robot fleet simulator with VDA 5050 support",
-      "url": "https://discourse.openrobotics.org/t/robot-fleet-simulator-with-vda-5050-support/60896",
+      "title": "Flight Autonomy Engineer - Stratospheric Autonomous Aircraft",
+      "url": "https://discourse.openrobotics.org/t/flight-autonomy-engineer-stratospheric-autonomous-aircraft/60957",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, I am working on a project to simulate robot fleets: botsim It supports VDA 5050 and LIF layouts, job dispatching, traffic control, batteries and charging. It runs headless, and you can replay a run in a viewer. Feedback is welcome. 1 post - 1 participant Read full topic",
+      "summary": "Hi everyone, We’re setting up our UK team following a significant ARIA grant award and business growth and have an exciting few years of flight test and development ahead of us. We’re looking to bring on board a Flight Autonomy Engineer to take on the challenge of developing our approach to managing",
       "deck": ""
     },
     {
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
       "deck": ""
     },
     {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
       "deck": ""
     },
     {
