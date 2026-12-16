@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T00:48:43.926905+00:00",
-  "story_count": 14,
+  "generated": "2026-12-16T15:41:23.139662+00:00",
+  "story_count": 16,
   "stories": [
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "deck": ""
     },
     {
@@ -17,6 +17,22 @@
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "deck": ""
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
+      "deck": ""
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
       "deck": ""
     },
     {
@@ -36,6 +52,14 @@
       "deck": ""
     },
     {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "category": "AI Research",
+      "summary": "",
+      "deck": ""
+    },
+    {
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face Blog",
@@ -44,11 +68,11 @@
       "deck": ""
     },
     {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face Blog",
-      "category": "AI Research",
-      "summary": "",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "source": "IEEE Spectrum Robotics",
+      "category": "Robotics",
+      "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids",
       "deck": ""
     },
     {
@@ -60,43 +84,35 @@
       "deck": ""
     },
     {
-      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
-      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
-      "source": "IEEE Spectrum Robotics",
-      "category": "Robotics",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July ",
-      "deck": ""
-    },
-    {
-      "title": "Rosdistro: openSUSE removed from the rosdep repository check",
-      "url": "https://discourse.openrobotics.org/t/rosdistro-opensuse-removed-from-the-rosdep-repository-check/61017",
+      "title": "Modeling turnstile speed gates in Open-RMF: handling anti-tailgating optical beams and wide-lane DoorState adapters",
+      "url": "https://discourse.openrobotics.org/t/modeling-turnstile-speed-gates-in-open-rmf-handling-anti-tailgating-optical-beams-and-wide-lane-doorstate-adapters/61046",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Heads up for anyone contributing rosdep rules. As discussed in today’s PMC meeting , we are planning to remove openSUSE from the rosdep repository check that runs on rosdistro PRs: Remove openSUSE from rosdep repo check by mjcarroll · Pull Request #56264 · ros/rosdistro · GitHub The check was still ",
+      "summary": "Hi everyone, We’re scoping an indoor delivery/service AMR deployment across multi-tenant commercial lobbies in the UAE where robots need to autonomously traverse lobby turnstiles and speed gates before reaching the elevator banks. Unlike standard automatic sliding doors, modern optical speed-gate ba",
       "deck": ""
     },
     {
-      "title": "ROS PMC Minutes for December 15, 2026",
-      "url": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-15-2026/61016",
+      "title": "Is ROS 2 / Nav2 commonly used for open-source quadrupeds, or what are the alternatives?",
+      "url": "https://discourse.openrobotics.org/t/is-ros-2-nav2-commonly-used-for-open-source-quadrupeds-or-what-are-the-alternatives/61045",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "The ROS PMC meeting for this week was on Tuesday, December 15, 2026. The notes from the meeting are available at ROS PMC weekly meeting agenda . ROS PMC Business [ @ahcorde ] The Client Library and ROSGraph Working Groups still need to be renewed ( osra-policies-and-procedures#28 , osra-policies-and",
+      "summary": "My team plans to buy an open-source research quadruped (under $10k, Jetson-class compute, full sensor suite) to study locomotion, balance, and rough terrain. So far, our only robotics experience is building a simulated walking hexapod in ROS 2 Humble with Nav2, Gazebo, and classical navigation algor",
       "deck": ""
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
       "deck": ""
     },
     {
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
       "deck": ""
     },
     {
