@@ -1,38 +1,22 @@
 {
-  "date": "2026-12-14",
-  "generated": "2026-12-14T21:46:08.777760+00:00",
-  "story_count": 16,
+  "date": "2026-12-16",
+  "generated": "2026-12-16T00:48:43.926905+00:00",
+  "story_count": 14,
   "stories": [
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "deck": ""
     },
     {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "deck": ""
-    },
-    {
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "deck": ""
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "deck": ""
     },
     {
@@ -52,67 +36,67 @@
       "deck": ""
     },
     {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
-      "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
-      "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center op",
+      "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential",
       "deck": ""
     },
     {
-      "title": "The Ups and Downs of Robot Sounds",
-      "url": "https://spectrum.ieee.org/robot-sounds",
+      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
-      "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July ",
       "deck": ""
     },
     {
-      "title": "[Internship] GNC Engineer: Rover-Drone for contact NDT inspection @ Outrevol, Mérignac, France",
-      "url": "https://discourse.openrobotics.org/t/internship-gnc-engineer-rover-drone-for-contact-ndt-inspection-outrevol-merignac-france/60959",
+      "title": "Rosdistro: openSUSE removed from the rosdep repository check",
+      "url": "https://discourse.openrobotics.org/t/rosdistro-opensuse-removed-from-the-rosdep-repository-check/61017",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, At Outrevol, we develop a robot designed to inspect hard-to-reach structures (wind turbines, dams, …) using contact-based NDT. Its architecture is quite unique: https://www.outrevol.com/ . We’re a young team of passionate engineers, and we’d love to welcome one more for 6-months and may",
+      "summary": "Heads up for anyone contributing rosdep rules. As discussed in today’s PMC meeting , we are planning to remove openSUSE from the rosdep repository check that runs on rosdistro PRs: Remove openSUSE from rosdep repo check by mjcarroll · Pull Request #56264 · ros/rosdistro · GitHub The check was still ",
       "deck": ""
     },
     {
-      "title": "Flight Autonomy Engineer - Stratospheric Autonomous Aircraft",
-      "url": "https://discourse.openrobotics.org/t/flight-autonomy-engineer-stratospheric-autonomous-aircraft/60957",
+      "title": "ROS PMC Minutes for December 15, 2026",
+      "url": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-15-2026/61016",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, We’re setting up our UK team following a significant ARIA grant award and business growth and have an exciting few years of flight test and development ahead of us. We’re looking to bring on board a Flight Autonomy Engineer to take on the challenge of developing our approach to managing",
+      "summary": "The ROS PMC meeting for this week was on Tuesday, December 15, 2026. The notes from the meeting are available at ROS PMC weekly meeting agenda . ROS PMC Business [ @ahcorde ] The Client Library and ROSGraph Working Groups still need to be renewed ( osra-policies-and-procedures#28 , osra-policies-and",
       "deck": ""
     },
     {
-      "title": "The AI clone economy",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Tech Review AI",
+      "category": "Industry",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "deck": ""
+    },
+    {
+      "title": "We might be easier to clone than we think",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
-      "deck": ""
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Tech Review AI",
-      "category": "Industry",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
       "deck": ""
     },
     {
