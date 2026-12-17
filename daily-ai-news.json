@@ -1,8 +1,16 @@
 {
-  "date": "2026-12-16",
-  "generated": "2026-12-16T15:41:23.139662+00:00",
-  "story_count": 16,
+  "date": "2026-12-17",
+  "generated": "2026-12-17T11:18:33.956112+00:00",
+  "story_count": 18,
   "stories": [
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI Blog",
+      "category": "AI Research",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "deck": ""
+    },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -12,24 +20,16 @@
       "deck": ""
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI Blog",
-      "category": "AI Research",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "deck": ""
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "DeepMind Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "source": "DeepMind Blog",
       "category": "AI Research",
       "summary": "",
@@ -52,16 +52,16 @@
       "deck": ""
     },
     {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -84,19 +84,43 @@
       "deck": ""
     },
     {
-      "title": "Modeling turnstile speed gates in Open-RMF: handling anti-tailgating optical beams and wide-lane DoorState adapters",
-      "url": "https://discourse.openrobotics.org/t/modeling-turnstile-speed-gates-in-open-rmf-handling-anti-tailgating-optical-beams-and-wide-lane-doorstate-adapters/61046",
-      "source": "ROS Discourse",
+      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "Hi everyone, We’re scoping an indoor delivery/service AMR deployment across multi-tenant commercial lobbies in the UAE where robots need to autonomously traverse lobby turnstiles and speed gates before reaching the elevator banks. Unlike standard automatic sliding doors, modern optical speed-gate ba",
+      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with &#8220;negligible&#8221; revenue appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "Is ROS 2 / Nav2 commonly used for open-source quadrupeds, or what are the alternatives?",
-      "url": "https://discourse.openrobotics.org/t/is-ros-2-nav2-commonly-used-for-open-source-quadrupeds-or-what-are-the-alternatives/61045",
+      "title": "The best of times, the worst of times: robotics investing in 2026",
+      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors. The post The best of times, the worst of times: robotics investing in 2026 appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
+      "title": "Native ROS 2 Jazzy support for unitree_ros2 on Ubuntu 24.04",
+      "url": "https://discourse.openrobotics.org/t/native-ros-2-jazzy-support-for-unitree-ros2-on-ubuntu-24-04/61060",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "My team plans to buy an open-source research quadruped (under $10k, Jetson-class compute, full sensor suite) to study locomotion, balance, and rough terrain. So far, our only robotics experience is building a simulated walking hexapod in ROS 2 Humble with Nav2, Gazebo, and classical navigation algor",
+      "summary": "I’ve been working on bringing native ROS 2 Jazzy support to Unitree’s unitree_ros2 packages while maintaining Humble compatibility. The implementation uses the packaged Cyclone DDS middleware, without requiring a Humble bridge or building Cyclone DDS from source. The branch is publicly available: gi",
+      "deck": ""
+    },
+    {
+      "title": "Windows implementation ongoing on the Buildfarm🪟 🏗️ 🧑‍🌾",
+      "url": "https://discourse.openrobotics.org/t/windows-implementation-ongoing-on-the-buildfarm/61057",
+      "source": "ROS Discourse",
+      "category": "Robotics",
+      "summary": "Hi folks! I’ve been doubling down on a new project that I’m doing in collaboration with Honu Robotics in the last 2 months (and still doing actually) and that is to get Windows up and running on the ROS2 buildfarm! At least… a start of it Context So the ROS 2 infrastructure (run by the lovely people",
+      "deck": ""
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review AI",
+      "category": "Industry",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
       "deck": ""
     },
     {
@@ -105,14 +129,6 @@
       "source": "MIT Tech Review AI",
       "category": "Industry",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
-      "deck": ""
-    },
-    {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review AI",
-      "category": "Industry",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
       "deck": ""
     },
     {
