@@ -1,38 +1,22 @@
 {
-  "date": "2026-12-17",
-  "generated": "2026-12-17T11:18:33.956112+00:00",
-  "story_count": 18,
+  "date": "2026-12-18",
+  "generated": "2026-12-18T10:51:40.424626+00:00",
+  "story_count": 14,
   "stories": [
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI Blog",
+      "category": "AI Research",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "deck": ""
+    },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "deck": ""
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI Blog",
-      "category": "AI Research",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "deck": ""
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
-      "deck": ""
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
       "deck": ""
     },
     {
@@ -52,16 +36,16 @@
       "deck": ""
     },
     {
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -84,35 +68,19 @@
       "deck": ""
     },
     {
-      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "source": "The Robot Report",
-      "category": "Robotics",
-      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with &#8220;negligible&#8221; revenue appeared first on The Robot Report .",
-      "deck": ""
-    },
-    {
-      "title": "The best of times, the worst of times: robotics investing in 2026",
-      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-      "source": "The Robot Report",
-      "category": "Robotics",
-      "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors. The post The best of times, the worst of times: robotics investing in 2026 appeared first on The Robot Report .",
-      "deck": ""
-    },
-    {
-      "title": "Native ROS 2 Jazzy support for unitree_ros2 on Ubuntu 24.04",
-      "url": "https://discourse.openrobotics.org/t/native-ros-2-jazzy-support-for-unitree-ros2-on-ubuntu-24-04/61060",
+      "title": "Working with the Inspire RH56: Teleoperation, Imitation Learning and Reinforcement Learning",
+      "url": "https://discourse.openrobotics.org/t/working-with-the-inspire-rh56-teleoperation-imitation-learning-and-reinforcement-learning/61135",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "I’ve been working on bringing native ROS 2 Jazzy support to Unitree’s unitree_ros2 packages while maintaining Humble compatibility. The implementation uses the packaged Cyclone DDS middleware, without requiring a Humble bridge or building Cyclone DDS from source. The branch is publicly available: gi",
+      "summary": "Hi everyone! I’m relatively new to robotics and robot learning, and I’ve been working on an open-source project using the Inspire RH56 robotic hand. The goal is to develop an end-to-end software pipeline that combines teleoperation, data collection, imitation learning and reinforcement learning to e",
       "deck": ""
     },
     {
-      "title": "Windows implementation ongoing on the Buildfarm🪟 🏗️ 🧑‍🌾",
-      "url": "https://discourse.openrobotics.org/t/windows-implementation-ongoing-on-the-buildfarm/61057",
+      "title": "ros2-detective: LLM-powered CLI that diagnoses TF and transform failures from your running robot",
+      "url": "https://discourse.openrobotics.org/t/ros2-detective-llm-powered-cli-that-diagnoses-tf-and-transform-failures-from-your-running-robot/61133",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi folks! I’ve been doubling down on a new project that I’m doing in collaboration with Honu Robotics in the last 2 months (and still doing actually) and that is to get Windows up and running on the ROS2 buildfarm! At least… a start of it Context So the ROS 2 infrastructure (run by the lovely people",
+      "summary": "TL;DR I built ros2-detective , an open-source CLI that collects the structured state of a running ROS2 system and uses Claude to produce a root cause + fix command for a failing robot. v0.1 is focused on the TF / transform family. pip install ros2-detective works today. Repo: GitHub - Prer1n1/ros2-d",
       "deck": ""
     },
     {
