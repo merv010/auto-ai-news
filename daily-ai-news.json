@@ -1,22 +1,38 @@
 {
-  "date": "2026-12-18",
-  "generated": "2026-12-18T10:51:40.424626+00:00",
-  "story_count": 14,
+  "date": "2026-12-19",
+  "generated": "2026-12-19T10:22:37.070353+00:00",
+  "story_count": 18,
   "stories": [
     {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "deck": ""
     },
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "deck": ""
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
+      "deck": ""
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
       "deck": ""
     },
     {
@@ -44,8 +60,8 @@
       "deck": ""
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -68,19 +84,35 @@
       "deck": ""
     },
     {
-      "title": "Working with the Inspire RH56: Teleoperation, Imitation Learning and Reinforcement Learning",
-      "url": "https://discourse.openrobotics.org/t/working-with-the-inspire-rh56-teleoperation-imitation-learning-and-reinforcement-learning/61135",
-      "source": "ROS Discourse",
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "source": "The Robot Report",
       "category": "Robotics",
-      "summary": "Hi everyone! I’m relatively new to robotics and robot learning, and I’ve been working on an open-source project using the Inspire RH56 robotic hand. The goal is to develop an end-to-end software pipeline that combines teleoperation, data collection, imitation learning and reinforcement learning to e",
+      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
       "deck": ""
     },
     {
-      "title": "ros2-detective: LLM-powered CLI that diagnoses TF and transform failures from your running robot",
-      "url": "https://discourse.openrobotics.org/t/ros2-detective-llm-powered-cli-that-diagnoses-tf-and-transform-failures-from-your-running-robot/61133",
+      "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+      "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
+      "title": "gridbased_dmpc: grid-based distributed MPC for fleets of mobile robots (ROS 2 Jazzy, Gazebo Harmonic)",
+      "url": "https://discourse.openrobotics.org/t/gridbased-dmpc-grid-based-distributed-mpc-for-fleets-of-mobile-robots-ros-2-jazzy-gazebo-harmonic/61222",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "TL;DR I built ros2-detective , an open-source CLI that collects the structured state of a running ROS2 system and uses Claude to produce a root cause + fix command for a failing robot. v0.1 is focused on the TF / transform family. pip install ros2-detective works today. Repo: GitHub - Prer1n1/ros2-d",
+      "summary": "Hi everyone, I would like to share gridbased_dmpc , a ROS 2 package for the coordination of fleets of differential-drive robots in industrial environments, now ported from ROS 1 Noetic to ROS 2 Jazzy and Gazebo Harmonic. Repository: GitHub - antonelloventurino/gridbased_dmpc: A ROS and Gazebo simula",
+      "deck": ""
+    },
+    {
+      "title": "ROS News for the Week of December 14th, 2026",
+      "url": "https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-14th-2026/61219",
+      "source": "ROS Discourse",
+      "category": "Robotics",
+      "summary": "ROS News for the Week of December 14th, 2026 The @mangdang Kickstarter for Mini Pupper 4 is now live, just in time for the holidays. This tiny but mighty robot has all the features of a full-size quadruped at a fraction of the price. If you would like to win one by simply posting about your project ",
       "deck": ""
     },
     {
