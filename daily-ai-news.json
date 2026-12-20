@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generated": "2026-12-19T10:22:37.070353+00:00",
+  "date": "2026-12-20",
+  "generated": "2026-12-20T10:28:59.773305+00:00",
   "story_count": 18,
   "stories": [
     {
@@ -100,19 +100,19 @@
       "deck": ""
     },
     {
+      "title": "New Packages for Lyrical 2026-12-17",
+      "url": "https://discourse.openrobotics.org/t/new-packages-for-lyrical-2026-12-17/61254",
+      "source": "ROS Discourse",
+      "category": "Robotics",
+      "summary": "We’re happy to announce 75 new packages and 403 updates are now available in ROS Lyrical. This sync was tagged as lyrical/2026-12-17 . Thank you to every maintainer and contributor who made these updates available! Package Updates for ROS Lyrical Updates to Ubuntu Resolute (amd64) (click for more de",
+      "deck": ""
+    },
+    {
       "title": "gridbased_dmpc: grid-based distributed MPC for fleets of mobile robots (ROS 2 Jazzy, Gazebo Harmonic)",
       "url": "https://discourse.openrobotics.org/t/gridbased-dmpc-grid-based-distributed-mpc-for-fleets-of-mobile-robots-ros-2-jazzy-gazebo-harmonic/61222",
       "source": "ROS Discourse",
       "category": "Robotics",
       "summary": "Hi everyone, I would like to share gridbased_dmpc , a ROS 2 package for the coordination of fleets of differential-drive robots in industrial environments, now ported from ROS 1 Noetic to ROS 2 Jazzy and Gazebo Harmonic. Repository: GitHub - antonelloventurino/gridbased_dmpc: A ROS and Gazebo simula",
-      "deck": ""
-    },
-    {
-      "title": "ROS News for the Week of December 14th, 2026",
-      "url": "https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-14th-2026/61219",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "ROS News for the Week of December 14th, 2026 The @mangdang Kickstarter for Mini Pupper 4 is now live, just in time for the holidays. This tiny but mighty robot has all the features of a full-size quadruped at a fraction of the price. If you would like to win one by simply posting about your project ",
       "deck": ""
     },
     {
