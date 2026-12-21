@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated": "2026-12-20T10:28:59.773305+00:00",
+  "date": "2026-12-21",
+  "generated": "2026-12-21T12:25:25.333841+00:00",
   "story_count": 18,
   "stories": [
     {
@@ -100,19 +100,19 @@
       "deck": ""
     },
     {
-      "title": "New Packages for Lyrical 2026-12-17",
-      "url": "https://discourse.openrobotics.org/t/new-packages-for-lyrical-2026-12-17/61254",
+      "title": "gaitOS: a ROS 2 framework for legged robots (Go2, R1, NAO) with MuJoCo, Gazebo, vendor interface emulation and learned policies",
+      "url": "https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "We’re happy to announce 75 new packages and 403 updates are now available in ROS Lyrical. This sync was tagged as lyrical/2026-12-17 . Thank you to every maintainer and contributor who made these updates available! Package Updates for ROS Lyrical Updates to Ubuntu Resolute (amd64) (click for more de",
+      "summary": "Hi everyone, I’d like to share gaitos , an open-source ROS 2 framework for legged robots that I have been working on: GitHub - juanscelyg/gaitos: ROS 2 framework for legged robots. One lifecycle node per robot runs a real-time cycle over a shared robot state; the hardware, the motors, the sensors, t",
       "deck": ""
     },
     {
-      "title": "gridbased_dmpc: grid-based distributed MPC for fleets of mobile robots (ROS 2 Jazzy, Gazebo Harmonic)",
-      "url": "https://discourse.openrobotics.org/t/gridbased-dmpc-grid-based-distributed-mpc-for-fleets-of-mobile-robots-ros-2-jazzy-gazebo-harmonic/61222",
+      "title": "Call for Independent Research Participation: Evidence-Aware Component Change and Authorization Revalidation",
+      "url": "https://discourse.openrobotics.org/t/call-for-independent-research-participation-evidence-aware-component-change-and-authorization-revalidation/61290",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, I would like to share gridbased_dmpc , a ROS 2 package for the coordination of fleets of differential-drive robots in industrial environments, now ported from ROS 1 Noetic to ROS 2 Jazzy and Gazebo Harmonic. Repository: GitHub - antonelloventurino/gridbased_dmpc: A ROS and Gazebo simula",
+      "summary": "The PlaceAuth Foundation, in collaboration with Devashri Datta, is seeking an independent voluntary evaluator for a focused research pilot examining the relationship between software component changes, assurance evidence, and authorization revalidation. The research explores the intersection of Safe",
       "deck": ""
     },
     {
