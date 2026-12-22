@@ -1,38 +1,22 @@
 {
-  "date": "2026-12-21",
-  "generated": "2026-12-21T12:25:25.333841+00:00",
-  "story_count": 18,
+  "date": "2026-12-22",
+  "generated": "2026-12-22T12:13:42.893113+00:00",
+  "story_count": 14,
   "stories": [
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "deck": ""
     },
     {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "deck": ""
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
-      "deck": ""
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "deck": ""
     },
     {
@@ -52,19 +36,27 @@
       "deck": ""
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
+      "deck": ""
+    },
+    {
+      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "source": "IEEE Spectrum Robotics",
+      "category": "Robotics",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July ",
       "deck": ""
     },
     {
@@ -76,59 +68,35 @@
       "deck": ""
     },
     {
-      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-      "source": "IEEE Spectrum Robotics",
-      "category": "Robotics",
-      "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential",
-      "deck": ""
-    },
-    {
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "The Robot Report",
-      "category": "Robotics",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
-      "deck": ""
-    },
-    {
-      "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
-      "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
-      "source": "The Robot Report",
-      "category": "Robotics",
-      "summary": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
-      "deck": ""
-    },
-    {
-      "title": "gaitOS: a ROS 2 framework for legged robots (Go2, R1, NAO) with MuJoCo, Gazebo, vendor interface emulation and learned policies",
-      "url": "https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303",
+      "title": "Open-source visual low-code programming for ROS 2 Jazzy + local Ollama AI (Docker & Jetson Orin NX)",
+      "url": "https://discourse.openrobotics.org/t/open-source-visual-low-code-programming-for-ros-2-jazzy-local-ollama-ai-docker-jetson-orin-nx/61330",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, I’d like to share gaitos , an open-source ROS 2 framework for legged robots that I have been working on: GitHub - juanscelyg/gaitos: ROS 2 framework for legged robots. One lifecycle node per robot runs a real-time cycle over a shared robot state; the hardware, the motors, the sensors, t",
+      "summary": "Hi everyone, We just released SHAPE under the Apache 2.0 license — an open-source, Blockly-based visual programming environment designed to connect ROS 2 (Jazzy) topics and nodes with MQTT , REST APIs , and local LLMs via Ollama . Our goal was to make rapid prototyping and multi-device orchestration",
       "deck": ""
     },
     {
-      "title": "Call for Independent Research Participation: Evidence-Aware Component Change and Authorization Revalidation",
-      "url": "https://discourse.openrobotics.org/t/call-for-independent-research-participation-evidence-aware-component-change-and-authorization-revalidation/61290",
+      "title": "Six-wheel rover with a robotic arm in ROS 2 Jazzy + Gazebo Harmonic",
+      "url": "https://discourse.openrobotics.org/t/six-wheel-rover-with-a-robotic-arm-in-ros-2-jazzy-gazebo-harmonic/61326",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "The PlaceAuth Foundation, in collaboration with Devashri Datta, is seeking an independent voluntary evaluator for a focused research pilot examining the relationship between software component changes, assurance evidence, and authorization revalidation. The research explores the intersection of Safe",
+      "summary": "Hi everyone, I built a ROS 2 Jazzy + Gazebo Harmonic simulation of a six-wheel skid-steer rover with a robotic arm. It drives through craters, pushes dynamic rocks, and picks a hammer off a table using inverse-kinematics grasp poses. Demo video (with narration linkedin): #ros2 #robotics #gazebo #rob",
       "deck": ""
     },
     {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
       "deck": ""
     },
     {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
       "deck": ""
     },
     {
