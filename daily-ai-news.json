@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-22T12:13:42.893113+00:00",
+  "date": "2026-12-23",
+  "generated": "2026-12-23T11:54:36.219606+00:00",
   "story_count": 14,
   "stories": [
     {
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "deck": ""
     },
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "deck": ""
     },
     {
@@ -52,11 +52,11 @@
       "deck": ""
     },
     {
-      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
       "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July ",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July ",
       "deck": ""
     },
     {
@@ -68,19 +68,19 @@
       "deck": ""
     },
     {
-      "title": "Open-source visual low-code programming for ROS 2 Jazzy + local Ollama AI (Docker & Jetson Orin NX)",
-      "url": "https://discourse.openrobotics.org/t/open-source-visual-low-code-programming-for-ros-2-jazzy-local-ollama-ai-docker-jetson-orin-nx/61330",
+      "title": "Mini Pupper 4 on an obstacle course: Nav2 reports \"goal reached\" too early",
+      "url": "https://discourse.openrobotics.org/t/mini-pupper-4-on-an-obstacle-course-nav2-reports-goal-reached-too-early/61373",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, We just released SHAPE under the Apache 2.0 license — an open-source, Blockly-based visual programming environment designed to connect ROS 2 (Jazzy) topics and nodes with MQTT , REST APIs , and local LLMs via Ollama . Our goal was to make rapid prototyping and multi-device orchestration",
+      "summary": "Hi everyone, We’ve been getting our small quadruped, Mini Pupper 4, to navigate a mini obstacle course with a little staircase, using a 2D lidar, slam_toolbox and Nav2 ( more about it here ). One problem we kept running into is Nav2 reporting “goal reached” prematurely while the robot is still stuck",
       "deck": ""
     },
     {
-      "title": "Six-wheel rover with a robotic arm in ROS 2 Jazzy + Gazebo Harmonic",
-      "url": "https://discourse.openrobotics.org/t/six-wheel-rover-with-a-robotic-arm-in-ros-2-jazzy-gazebo-harmonic/61326",
+      "title": "This Week at Open Robotics Headquarters (2026-12-22)",
+      "url": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-12-22/61370",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, I built a ROS 2 Jazzy + Gazebo Harmonic simulation of a six-wheel skid-steer rover with a robotic arm. It drives through craters, pushes dynamic rocks, and picks a hammer off a table using inverse-kinematics grasp poses. Demo video (with narration linkedin): #ros2 #robotics #gazebo #rob",
+      "summary": "They tell us we’re in the holiday season, but no one told our inboxes and calendars, which are as full as ever. It doesn’t help that each of us participated in a difference conference in the past couple of weeks, leading to a lot of post-event follow-ups. Not all of them will pan out, but a lot of t",
       "deck": ""
     },
     {
