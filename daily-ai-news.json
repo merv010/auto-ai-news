@@ -1,22 +1,38 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-23T11:54:36.219606+00:00",
-  "story_count": 14,
+  "date": "2026-12-24",
+  "generated": "2026-12-24T11:59:27.918825+00:00",
+  "story_count": 16,
   "stories": [
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "deck": ""
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI Blog",
       "category": "AI Research",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "deck": ""
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "deck": ""
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
       "deck": ""
     },
     {
@@ -52,6 +68,14 @@
       "deck": ""
     },
     {
+      "title": "The Top 5 Robotics Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+      "source": "IEEE Spectrum Robotics",
+      "category": "Robotics",
+      "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be (",
+      "deck": ""
+    },
+    {
       "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
       "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
       "source": "IEEE Spectrum Robotics",
@@ -60,43 +84,35 @@
       "deck": ""
     },
     {
-      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-      "source": "IEEE Spectrum Robotics",
-      "category": "Robotics",
-      "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids",
-      "deck": ""
-    },
-    {
-      "title": "Mini Pupper 4 on an obstacle course: Nav2 reports \"goal reached\" too early",
-      "url": "https://discourse.openrobotics.org/t/mini-pupper-4-on-an-obstacle-course-nav2-reports-goal-reached-too-early/61373",
+      "title": "Happy Holidays from Open-RMF: Next-Gen Prototype Demos",
+      "url": "https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, We’ve been getting our small quadruped, Mini Pupper 4, to navigate a mini obstacle course with a little staircase, using a 2D lidar, slam_toolbox and Nav2 ( more about it here ). One problem we kept running into is Nav2 reporting “goal reached” prematurely while the robot is still stuck",
+      "summary": "Happy Holidays, everyone! Before heading into the break, we wanted to share a few demos from the Open-RMF next-generation prototype, along with a snapshot of how the multi-agent planning and execution stack is scaling so far. Please note that this is a status update rather than a formal release, so ",
       "deck": ""
     },
     {
-      "title": "This Week at Open Robotics Headquarters (2026-12-22)",
-      "url": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-12-22/61370",
+      "title": "## RoboTool: CAD-Native Robotics Kinematics and Pinocchio Integration in FreeCAD",
+      "url": "https://discourse.openrobotics.org/t/robotool-cad-native-robotics-kinematics-and-pinocchio-integration-in-freecad/61405",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "They tell us we’re in the holiday season, but no one told our inboxes and calendars, which are as full as ever. It doesn’t help that each of us participated in a difference conference in the past couple of weeks, leading to a lot of post-event follow-ups. Not all of them will pan out, but a lot of t",
+      "summary": "Hi everyone! I’ve been developing RoboTool , an independent robotics kinematics library designed to provide transparent mathematical implementations for robot analysis, differential kinematics and numerical inverse kinematics. The project originally started as a lightweight, URDF-native library impl",
       "deck": ""
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
       "deck": ""
     },
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "source": "MIT Tech Review AI",
       "category": "Industry",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat",
       "deck": ""
     },
     {
