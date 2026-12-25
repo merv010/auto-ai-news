@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generated": "2026-12-24T11:59:27.918825+00:00",
+  "date": "2026-12-25",
+  "generated": "2026-12-25T11:51:16.026961+00:00",
   "story_count": 16,
   "stories": [
     {
@@ -68,6 +68,14 @@
       "deck": ""
     },
     {
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source": "IEEE Spectrum Robotics",
+      "category": "Robotics",
+      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
+      "deck": ""
+    },
+    {
       "title": "The Top 5 Robotics Stories of 2026",
       "url": "https://spectrum.ieee.org/top-robots-stories-2026",
       "source": "IEEE Spectrum Robotics",
@@ -76,27 +84,19 @@
       "deck": ""
     },
     {
-      "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
-      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-      "source": "IEEE Spectrum Robotics",
+      "title": "Hybrid fleets on Next-Gen Open-RMF: combining fixed-path and MAPF-planned robots (Master's thesis)",
+      "url": "https://discourse.openrobotics.org/t/hybrid-fleets-on-next-gen-open-rmf-combining-fixed-path-and-mapf-planned-robots-masters-thesis/61454",
+      "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July ",
+      "summary": "Hi everyone, I’m a master’s student working on traffic management for fleets of autonomous mobile robots in industrial environments. I’d like to do my thesis work together with Open-RMF and release it as open source. The goal Many industrial sites need both kinds of navigation: robots that must stay",
       "deck": ""
     },
     {
-      "title": "Happy Holidays from Open-RMF: Next-Gen Prototype Demos",
-      "url": "https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407",
+      "title": "Best pattern for a composable node that publishes diagnostics only when parameters change?",
+      "url": "https://discourse.openrobotics.org/t/best-pattern-for-a-composable-node-that-publishes-diagnostics-only-when-parameters-change/61444",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Happy Holidays, everyone! Before heading into the break, we wanted to share a few demos from the Open-RMF next-generation prototype, along with a snapshot of how the multi-agent planning and execution stack is scaling so far. Please note that this is a status update rather than a formal release, so ",
-      "deck": ""
-    },
-    {
-      "title": "## RoboTool: CAD-Native Robotics Kinematics and Pinocchio Integration in FreeCAD",
-      "url": "https://discourse.openrobotics.org/t/robotool-cad-native-robotics-kinematics-and-pinocchio-integration-in-freecad/61405",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "Hi everyone! I’ve been developing RoboTool , an independent robotics kinematics library designed to provide transparent mathematical implementations for robot analysis, differential kinematics and numerical inverse kinematics. The project originally started as a lightweight, URDF-native library impl",
+      "summary": "I’m writing a small ROS 2 composable node that monitors a few parameters and publishes a diagnostic message only when one of them changes. Right now I poll in a timer callback, compare against a cached snapshot, and call publish() when the values differ. Is there a cleaner pattern for this in rclcpp",
       "deck": ""
     },
     {
