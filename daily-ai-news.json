@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "generated": "2026-12-25T11:51:16.026961+00:00",
+  "date": "2026-12-26",
+  "generated": "2026-12-26T11:20:02.811551+00:00",
   "story_count": 16,
   "stories": [
     {
@@ -68,19 +68,19 @@
       "deck": ""
     },
     {
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "source": "IEEE Spectrum Robotics",
+      "category": "Robotics",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July ",
+      "deck": ""
+    },
+    {
       "title": "Humanoid Robots Take a Step Back From Legs",
       "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
       "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
-      "deck": ""
-    },
-    {
-      "title": "The Top 5 Robotics Stories of 2026",
-      "url": "https://spectrum.ieee.org/top-robots-stories-2026",
-      "source": "IEEE Spectrum Robotics",
-      "category": "Robotics",
-      "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be (",
       "deck": ""
     },
     {
