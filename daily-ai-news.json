@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
-  "generated": "2026-12-26T11:20:02.811551+00:00",
-  "story_count": 16,
+  "date": "2026-12-27",
+  "generated": "2026-12-27T11:29:31.933825+00:00",
+  "story_count": 14,
   "stories": [
     {
       "title": "Animating worlds",
@@ -17,22 +17,6 @@
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "deck": ""
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "deck": ""
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
       "deck": ""
     },
     {
@@ -84,19 +68,19 @@
       "deck": ""
     },
     {
+      "title": "Choosing ROS 2 DDS QoS and intra-process zero-copy pipelines for high-throughput industrial vision inspection nodes",
+      "url": "https://discourse.openrobotics.org/t/choosing-ros-2-dds-qos-and-intra-process-zero-copy-pipelines-for-high-throughput-industrial-vision-inspection-nodes/61497",
+      "source": "ROS Discourse",
+      "category": "Robotics",
+      "summary": "We are designing a ROS 2 perception pipeline for industrial visual inspection where multiple 2K cameras feed a local GPU inference node running defect detection and OCR, while downstream logging and alert nodes consume structured detection messages. Two architecture questions for teams running high-",
+      "deck": ""
+    },
+    {
       "title": "Hybrid fleets on Next-Gen Open-RMF: combining fixed-path and MAPF-planned robots (Master's thesis)",
       "url": "https://discourse.openrobotics.org/t/hybrid-fleets-on-next-gen-open-rmf-combining-fixed-path-and-mapf-planned-robots-masters-thesis/61454",
       "source": "ROS Discourse",
       "category": "Robotics",
       "summary": "Hi everyone, I’m a master’s student working on traffic management for fleets of autonomous mobile robots in industrial environments. I’d like to do my thesis work together with Open-RMF and release it as open source. The goal Many industrial sites need both kinds of navigation: robots that must stay",
-      "deck": ""
-    },
-    {
-      "title": "Best pattern for a composable node that publishes diagnostics only when parameters change?",
-      "url": "https://discourse.openrobotics.org/t/best-pattern-for-a-composable-node-that-publishes-diagnostics-only-when-parameters-change/61444",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "I’m writing a small ROS 2 composable node that monitors a few parameters and publishes a diagnostic message only when one of them changes. Right now I poll in a timer callback, compare against a cached snapshot, and call publish() when the values differ. Is there a cleaner pattern for this in rclcpp",
       "deck": ""
     },
     {
