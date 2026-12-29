@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generated": "2026-12-28T13:45:32.197106+00:00",
+  "date": "2026-12-29",
+  "generated": "2026-12-29T13:10:34.649936+00:00",
   "story_count": 16,
   "stories": [
     {
@@ -17,22 +17,6 @@
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "deck": ""
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
-      "deck": ""
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "deck": ""
     },
     {
@@ -81,6 +65,22 @@
       "source": "IEEE Spectrum Robotics",
       "category": "Robotics",
       "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
+      "deck": ""
+    },
+    {
+      "title": "10 most popular robotics stories of 2026",
+      "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
+      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+      "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "The Robotics Summit &#038; Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. The post Robotics Summit 2027 call for speakers ends Dec. 30 appeared first on The Robot Report .",
       "deck": ""
     },
     {
