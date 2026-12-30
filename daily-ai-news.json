@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "generated": "2026-12-29T13:10:34.649936+00:00",
-  "story_count": 16,
+  "date": "2026-12-30",
+  "generated": "2026-12-30T12:22:58.461335+00:00",
+  "story_count": 18,
   "stories": [
     {
       "title": "Animating worlds",
@@ -17,6 +17,22 @@
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "deck": ""
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
+      "deck": ""
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "deck": ""
     },
     {
@@ -68,6 +84,14 @@
       "deck": ""
     },
     {
+      "title": "10 robotics funding deals worth more than $1B in 2026",
+      "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion. The post 10 robotics funding deals worth more than $1B in 2026 appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
       "title": "10 most popular robotics stories of 2026",
       "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
       "source": "The Robot Report",
@@ -76,27 +100,19 @@
       "deck": ""
     },
     {
-      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
-      "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
-      "source": "The Robot Report",
+      "title": "New course: ROS 2 Motion, Perception and Control (ROS 2 Jazzy, code on GitHub)",
+      "url": "https://discourse.openrobotics.org/t/new-course-ros-2-motion-perception-and-control-ros-2-jazzy-code-on-github/61610",
+      "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "The Robotics Summit &#038; Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. The post Robotics Summit 2027 call for speakers ends Dec. 30 appeared first on The Robot Report .",
+      "summary": "Hello everyone, I am glad to announce my second ROS 2 course: ROS 2 Motion, Perception and Control . In the first course, we learned nodes, topics, services and launch files. In this one, we make the robot move, see and react. What you will learn Move a robot to a goal with Python Read encoders, IMU",
       "deck": ""
     },
     {
-      "title": "Choosing ROS 2 DDS QoS and intra-process zero-copy pipelines for high-throughput industrial vision inspection nodes",
-      "url": "https://discourse.openrobotics.org/t/choosing-ros-2-dds-qos-and-intra-process-zero-copy-pipelines-for-high-throughput-industrial-vision-inspection-nodes/61497",
+      "title": "Runtime policy changes: Where should mission revalidation live in a ROS 2 architecture?",
+      "url": "https://discourse.openrobotics.org/t/runtime-policy-changes-where-should-mission-revalidation-live-in-a-ros-2-architecture/61584",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "We are designing a ROS 2 perception pipeline for industrial visual inspection where multiple 2K cameras feed a local GPU inference node running defect detection and OCR, while downstream logging and alert nodes consume structured detection messages. Two architecture questions for teams running high-",
-      "deck": ""
-    },
-    {
-      "title": "Hybrid fleets on Next-Gen Open-RMF: combining fixed-path and MAPF-planned robots (Master's thesis)",
-      "url": "https://discourse.openrobotics.org/t/hybrid-fleets-on-next-gen-open-rmf-combining-fixed-path-and-mapf-planned-robots-masters-thesis/61454",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "Hi everyone, I’m a master’s student working on traffic management for fleets of autonomous mobile robots in industrial environments. I’d like to do my thesis work together with Open-RMF and release it as open source. The goal Many industrial sites need both kinds of navigation: robots that must stay",
+      "summary": "I’ve been exploring an architectural question around autonomous robot operations and would be interested in how others in the ROS community approach it. Consider a hospital delivery robot executing an authorized mission. While the mission is underway, an operational constraint changes: A corridor be",
       "deck": ""
     },
     {
