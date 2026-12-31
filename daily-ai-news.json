@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-30T12:22:58.461335+00:00",
-  "story_count": 18,
+  "date": "2026-12-31",
+  "generated": "2026-12-31T12:46:23.916431+00:00",
+  "story_count": 16,
   "stories": [
     {
       "title": "Animating worlds",
@@ -17,22 +17,6 @@
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "deck": ""
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "",
-      "deck": ""
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "DeepMind Blog",
-      "category": "AI Research",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "deck": ""
     },
     {
@@ -84,6 +68,14 @@
       "deck": ""
     },
     {
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
       "title": "10 robotics funding deals worth more than $1B in 2026",
       "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
       "source": "The Robot Report",
@@ -92,27 +84,19 @@
       "deck": ""
     },
     {
-      "title": "10 most popular robotics stories of 2026",
-      "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
-      "source": "The Robot Report",
+      "title": "My Discourse Thread has been flaghed as Spam",
+      "url": "https://discourse.openrobotics.org/t/my-discourse-thread-has-been-flaghed-as-spam/61679",
+      "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
+      "summary": "Hello there! I have started a long thread about the Supervisory Gate and is hidden because of the community flaghing it as Spam and promotional. This is realy unfair and i want to ask you to revise this post. The only thing i wanted is to give value especialy with the failures mentions and this has ",
       "deck": ""
     },
     {
-      "title": "New course: ROS 2 Motion, Perception and Control (ROS 2 Jazzy, code on GitHub)",
-      "url": "https://discourse.openrobotics.org/t/new-course-ros-2-motion-perception-and-control-ros-2-jazzy-code-on-github/61610",
+      "title": "GLOBAL AI AUTOMATION — call for supervised pilot feedback (experimental)",
+      "url": "https://discourse.openrobotics.org/t/global-ai-automation-call-for-supervised-pilot-feedback-experimental/61671",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hello everyone, I am glad to announce my second ROS 2 course: ROS 2 Motion, Perception and Control . In the first course, we learned nodes, topics, services and launch files. In this one, we make the robot move, see and react. What you will learn Move a robot to a goal with Python Read encoders, IMU",
-      "deck": ""
-    },
-    {
-      "title": "Runtime policy changes: Where should mission revalidation live in a ROS 2 architecture?",
-      "url": "https://discourse.openrobotics.org/t/runtime-policy-changes-where-should-mission-revalidation-live-in-a-ros-2-architecture/61584",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "I’ve been exploring an architectural question around autonomous robot operations and would be interested in how others in the ROS community approach it. Consider a hospital delivery robot executing an authorized mission. While the mission is underway, an operational constraint changes: A corridor be",
+      "summary": "Hello everyone, I am sharing **GLOBAL AI AUTOMATION** once here in Projects and asking for honest technical feedback and, where appropriate, interest in a small supervised pilot. Please reply in this topic; I will not repeatedly promote it or send unsolicited messages. ## What it is An experimental ",
       "deck": ""
     },
     {
