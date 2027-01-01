@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generated": "2026-12-31T12:46:23.916431+00:00",
+  "date": "2027-01-01",
+  "generated": "2027-01-01T13:16:30.165792+00:00",
   "story_count": 16,
   "stories": [
     {
@@ -36,16 +36,16 @@
       "deck": ""
     },
     {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
       "deck": ""
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "Hugging Face Blog",
       "category": "AI Research",
       "summary": "",
@@ -68,6 +68,14 @@
       "deck": ""
     },
     {
+      "title": "Is your organization ready for robots?",
+      "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "source": "The Robot Report",
+      "category": "Robotics",
+      "summary": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report. The post Is your organization ready for robots? appeared first on The Robot Report .",
+      "deck": ""
+    },
+    {
       "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
       "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
       "source": "The Robot Report",
@@ -76,27 +84,19 @@
       "deck": ""
     },
     {
-      "title": "10 robotics funding deals worth more than $1B in 2026",
-      "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
-      "source": "The Robot Report",
+      "title": "Simulating a voice from the next room (NLOS) on a ROS map",
+      "url": "https://discourse.openrobotics.org/t/simulating-a-voice-from-the-next-room-nlos-on-a-ros-map/61697",
+      "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion. The post 10 robotics funding deals worth more than $1B in 2026 appeared first on The Robot Report .",
+      "summary": "Hi everyone, When someone talks to a robot from the next room, there is no line of sight (NLOS) and the voice comes in around the door frame. Direction estimates then often point at the doorway, not at the person. Here the estimate follows the doorway until the robot gets around the wall. I had trou",
       "deck": ""
     },
     {
-      "title": "My Discourse Thread has been flaghed as Spam",
-      "url": "https://discourse.openrobotics.org/t/my-discourse-thread-has-been-flaghed-as-spam/61679",
+      "title": "How do you keep track of changes to a robot's safety settings in the field?",
+      "url": "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hello there! I have started a long thread about the Supervisory Gate and is hidden because of the community flaghing it as Spam and promotional. This is realy unfair and i want to ask you to revise this post. The only thing i wanted is to give value especialy with the failures mentions and this has ",
-      "deck": ""
-    },
-    {
-      "title": "GLOBAL AI AUTOMATION — call for supervised pilot feedback (experimental)",
-      "url": "https://discourse.openrobotics.org/t/global-ai-automation-call-for-supervised-pilot-feedback-experimental/61671",
-      "source": "ROS Discourse",
-      "category": "Robotics",
-      "summary": "Hello everyone, I am sharing **GLOBAL AI AUTOMATION** once here in Projects and asking for honest technical feedback and, where appropriate, interest in a small supervised pilot. Please reply in this topic; I will not repeatedly promote it or send unsolicited messages. ## What it is An experimental ",
+      "summary": "From 20 January, new machines sold in the EU must collect evidence when their software or configuration is changed, and keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f)). On 31 December a standard on this, EN 50742, was added to the",
       "deck": ""
     },
     {
