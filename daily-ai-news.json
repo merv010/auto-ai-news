@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "generated": "2027-01-01T13:16:30.165792+00:00",
-  "story_count": 16,
+  "date": "2027-01-02",
+  "generated": "2027-01-02T11:49:19.767309+00:00",
+  "story_count": 18,
   "stories": [
     {
       "title": "Animating worlds",
@@ -17,6 +17,22 @@
       "source": "OpenAI Blog",
       "category": "AI Research",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "deck": ""
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "",
+      "deck": ""
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "DeepMind Blog",
+      "category": "AI Research",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "deck": ""
     },
     {
@@ -84,19 +100,19 @@
       "deck": ""
     },
     {
-      "title": "Simulating a voice from the next room (NLOS) on a ROS map",
-      "url": "https://discourse.openrobotics.org/t/simulating-a-voice-from-the-next-room-nlos-on-a-ros-map/61697",
+      "title": "What went wrong when you took your robot outside?",
+      "url": "https://discourse.openrobotics.org/t/what-went-wrong-when-you-took-your-robot-outside/61722",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "Hi everyone, When someone talks to a robot from the next room, there is no line of sight (NLOS) and the voice comes in around the door frame. Direction estimates then often point at the doorway, not at the person. Here the estimate follows the doorway until the robot gets around the wall. I had trou",
+      "summary": "Hi everyone, I’m planning a ROS 2 platform for outdoor work. Before I design anything, I’d love to hear from people who have already been through it. If you’ve run a robot outdoors, on a farm, a construction site, a research project, anywhere: What was it supposed to do? What kept going wrong, and h",
       "deck": ""
     },
     {
-      "title": "How do you keep track of changes to a robot's safety settings in the field?",
-      "url": "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
+      "title": "[Tool] URDF Mass and Inertia Manager – Open-source GUI & CLI to inspect, validate, and recalculate URDF inertias",
+      "url": "https://discourse.openrobotics.org/t/tool-urdf-mass-and-inertia-manager-open-source-gui-cli-to-inspect-validate-and-recalculate-urdf-inertias/61721",
       "source": "ROS Discourse",
       "category": "Robotics",
-      "summary": "From 20 January, new machines sold in the EU must collect evidence when their software or configuration is changed, and keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f)). On 31 December a standard on this, EN 50742, was added to the",
+      "summary": "Hi everyone,While building my spherical robot (Raven), I ran into a recurring headache: my URDF export pipeline wasn’t letting me easily update link masses/materials, and debugging bad inertia tensors before loading into simulation was tedious.To solve this, I built URDF Mass and Inertia Manager, an",
       "deck": ""
     },
     {
